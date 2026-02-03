@@ -1,0 +1,58 @@
+# Custom .gitignore cho user_data
+
+# API Keys và Config nhạy cảm
+user_data/config.json
+user_data/config.*.json
+*.env
+.env
+
+# Data files (không cần commit data)
+user_data/data/**
+!user_data/data/.gitkeep
+
+# Backtest results
+user_data/backtest_results/**
+!user_data/backtest_results/.gitkeep
+
+# Logs
+user_data/logs/**
+!user_data/logs/.gitkeep
+
+# Notebook checkpoints
+user_data/notebooks/.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+fix_dns.py
+demo_backtest.py
+test_strategy.py
+save_sample_data.py
+TEST_RESULTS.md
+
+# Chỉ giữ lại strategies và notebooks quan trọng
+# user_data/strategies/* - Keep này
+# user_data/notebooks/* - Keep này nếu cần
